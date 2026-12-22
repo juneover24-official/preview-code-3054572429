@@ -1,7 +1,7 @@
 {
   "qq_number": "3054572429",
   "group_number": "1136066678",
-  "updated_at": "2026-12-19T12:01:01+00:00",
+  "updated_at": "2026-12-22T15:25:55+00:00",
   "skins": [
     {
       "name": "语๑甜味曲奇星普通版",
@@ -65,6 +65,13 @@
       "thumb": "语の署名会03.bds_py_26_light_thumb.png",
       "full": "语の署名会03.bds_py_26_light_thumb.png",
       "file_id": "52678560"
+    },
+    {
+      "name": "语の署名会04无署名版",
+      "file": "语の署名会04无署名版.bds",
+      "thumb": "语の署名会04无署名版.bds_py_26_light_thumb.png",
+      "full": "语の署名会04无署名版.bds_py_26_light_thumb.png",
+      "file_id": "52735784"
     }
   ]
 }
